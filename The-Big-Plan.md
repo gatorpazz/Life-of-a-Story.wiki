@@ -42,11 +42,16 @@
 
 ### Feature: Books can be marked as complete
 
-  * [ ] A user can mark a book as complete
+  * [ ] A user can mark a book as complete so they can see how many books they've read
     * [ ] Marking the book as complete saves the current timestamp
+    * [ ] A count is kept of completed books
 
 ### Feature: New Book
 
   * [ ] A user can search for a new book to help them decide what to read
     * [ ] Google books or similar API integration
       * [ ] Have that data stored in the user's profile upon selection
+
+### Feature: Meetups
+
+  * 
