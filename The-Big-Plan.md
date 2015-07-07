@@ -54,4 +54,5 @@
 
 ### Feature: Meetups
 
-  * 
+  * [ ] A user can look for a local book club...somehow
+    * [ ] Need to find a website that has book clubs
