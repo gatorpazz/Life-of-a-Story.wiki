@@ -8,7 +8,9 @@
 
   * A user can add books to their account so they can have a list of books
 
-  * A user can make notes in books to remember certain parts, write down what they like about the book, or whatever they really want really so that they can remember
+  * A user can make notes in books to remember certain parts, write down what they like about the book, or whatever they want really so that they can remember
+
+  * A user can delete notes in books in case they don't want them anymore
 
   * A user can delete books from their account in case they don't want it on their account
   
