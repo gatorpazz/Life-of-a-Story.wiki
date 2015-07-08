@@ -9,7 +9,7 @@
   * A user can add books to their account so they can have a list of books
     * Title
     * Author
-    * Book Cover (via an image url)
+    * Book Cover (via an image url, experimental)
 
   * A user can make notes in books to remember certain parts, write down what they like about the book, or whatever they want really so that they can remember
 
