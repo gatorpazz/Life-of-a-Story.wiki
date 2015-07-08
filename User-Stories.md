@@ -1,6 +1,6 @@
 # MVP
 
-  * A user can create an account that will keep track of their books that they have read or are reading
+  * A future user can create an account that will keep track of their books that they have read or are reading
 
   * A user can login to their account so that they can make changes to it
 
