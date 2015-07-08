@@ -32,13 +32,13 @@
 
   * [ ] A user can delete notes on books in their account in case for whatever reason they don't want that note
 
-### Feature: Total Book Number
-
-  * [ ] A user can see the total number of books on his account page
-
 # Stretch Goals
 
 ## Features that would be nice
+
+### Feature: Total Book Number
+
+  * [ ] A user can see the total number of books on his account page
 
 ### Feature: Books can be marked as complete
 
